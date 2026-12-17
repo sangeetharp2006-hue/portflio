@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338ca" />
+      <stop offset="50%" stop-color="#6d28d9" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="60" y1="110" x2="1140" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.10)" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1e1b4b" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" rx="20" fill="url(#bgGrad)" />
+  <circle cx="1050" cy="120" r="180" fill="#38bdf8" opacity="0.14" />
+  <circle cx="160" cy="620" r="220" fill="#a855f7" opacity="0.22" />
+
+  <!-- Top Header -->
+  <rect x="64" y="42" width="76" height="50" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.3)" />
+  <text x="102" y="74" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="18" fill="#ffffff">DWR</text>
+  <text x="160" y="64" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#ffffff">Digital Work Record</text>
+  <text x="160" y="88" font-family="Inter, sans-serif" font-size="14" fill="rgba(255,255,255,0.78)">Organise your daily home, grocery &amp; work records</text>
+
+  <text x="1010" y="72" text-anchor="end" font-family="Inter, sans-serif" font-size="14" fill="rgba(255,255,255,0.9)">Hello, User</text>
+  <circle cx="1040" cy="67" r="14" fill="rgba(255,255,255,0.25)" stroke="rgba(255,255,255,0.4)" />
+  <circle cx="1040" cy="67" r="5" fill="#ffffff" />
+  <text x="1130" y="72" text-anchor="end" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#ffffff">Logout</text>
+
+  <!-- Main Glass Panel -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="122" width="1072" height="528" rx="22" fill="url(#glassGrad)" stroke="rgba(255,255,255,0.26)" stroke-width="1.5" />
+  </g>
+
+  <!-- Action Bar -->
+  <rect x="92" y="152" width="198" height="44" rx="10" fill="#ffffff" />
+  <text x="112" y="179" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#1e1b4b">Choose record type</text>
+  <path d="M262 171 L269 178 L276 171" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="306" y="152" width="132" height="44" rx="10" fill="#4f46e5" stroke="rgba(255,255,255,0.25)" />
+  <text x="372" y="179" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#ffffff">+ Quick Add</text>
+
+  <rect x="452" y="152" width="128" height="44" rx="10" fill="#6366f1" stroke="rgba(255,255,255,0.25)" />
+  <text x="516" y="179" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#ffffff">Export CSV</text>
+
+  <!-- Summary Cards -->
+  <rect x="92" y="220" width="244" height="98" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.2)" />
+  <text x="114" y="248" font-family="Inter, sans-serif" font-weight="600" font-size="12" letter-spacing="0.8" fill="rgba(255,255,255,0.78)">HOME RECORDS</text>
+  <text x="114" y="294" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="34" fill="#ffffff">08</text>
+
+  <rect x="352" y="220" width="244" height="98" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.2)" />
+  <text x="374" y="248" font-family="Inter, sans-serif" font-weight="600" font-size="12" letter-spacing="0.8" fill="rgba(255,255,255,0.78)">GROCERY ITEMS</text>
+  <text x="374" y="294" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="34" fill="#ffffff">12</text>
+
+  <rect x="612" y="220" width="244" height="98" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.2)" />
+  <text x="634" y="248" font-family="Inter, sans-serif" font-weight="600" font-size="12" letter-spacing="0.8" fill="rgba(255,255,255,0.78)">SAVED WORK TYPES</text>
+  <text x="634" y="294" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="34" fill="#ffffff">05</text>
+
+  <rect x="872" y="220" width="236" height="98" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.2)" />
+  <text x="894" y="248" font-family="Inter, sans-serif" font-weight="600" font-size="12" letter-spacing="0.8" fill="rgba(255,255,255,0.78)">LAST SYNC</text>
+  <text x="894" y="294" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="30" fill="#ffffff">Today</text>
+
+  <!-- Saved Records Table -->
+  <text x="92" y="362" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#ffffff">Saved Records</text>
+  <rect x="92" y="382" width="1016" height="218" rx="16" fill="#ffffff" />
+
+  <text x="122" y="420" font-family="Inter, sans-serif" font-weight="700" font-size="14" fill="#1e293b">Record</text>
+  <text x="620" y="420" font-family="Inter, sans-serif" font-weight="700" font-size="14" fill="#1e293b">Category</text>
+  <text x="800" y="420" font-family="Inter, sans-serif" font-weight="700" font-size="14" fill="#1e293b">Date</text>
+  <text x="1020" y="420" font-family="Inter, sans-serif" font-weight="700" font-size="14" fill="#1e293b">Status</text>
+  <line x1="112" y1="438" x2="1088" y2="438" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="122" y="476" font-family="Inter, sans-serif" font-size="14" fill="#334155">Monthly Household Expenses</text>
+  <text x="620" y="476" font-family="Inter, sans-serif" font-size="14" fill="#475569">Home</text>
+  <text x="800" y="476" font-family="Inter, sans-serif" font-size="14" fill="#475569">02 Dec 2026</text>
+  <text x="1020" y="476" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#4338ca">Saved</text>
+  <line x1="112" y1="494" x2="1088" y2="494" stroke="#f1f5f9" stroke-width="1.5" />
+
+  <text x="122" y="528" font-family="Inter, sans-serif" font-size="14" fill="#334155">Weekly Grocery List</text>
+  <text x="620" y="528" font-family="Inter, sans-serif" font-size="14" fill="#475569">Grocery</text>
+  <text x="800" y="528" font-family="Inter, sans-serif" font-size="14" fill="#475569">01 Dec 2026</text>
+  <text x="1020" y="528" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#4338ca">Saved</text>
+  <line x1="112" y1="546" x2="1088" y2="546" stroke="#f1f5f9" stroke-width="1.5" />
+
+  <text x="122" y="578" font-family="Inter, sans-serif" font-size="14" fill="#334155">Maintenance Notes</text>
+  <text x="620" y="578" font-family="Inter, sans-serif" font-size="14" fill="#475569">Work</text>
+  <text x="800" y="578" font-family="Inter, sans-serif" font-size="14" fill="#475569">28 Nov 2026</text>
+  <text x="1020" y="578" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#4338ca">Saved</text>
+
+  <text x="92" y="628" font-family="Inter, sans-serif" font-size="12" fill="rgba(255,255,255,0.72)">Illustrative interface preview based on supplied HTML layout (sample data shown)</text>
+</svg>
